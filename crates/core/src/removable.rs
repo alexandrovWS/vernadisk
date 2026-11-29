@@ -2,7 +2,6 @@
 
 use crate::disks::{volumes, Volume};
 use crate::platform::Os;
-use std::process::Command;
 
 /// Volúmenes que se pueden desconectar: memorias, tarjetas y discos externos.
 pub fn list() -> Vec<Volume> {
@@ -29,14 +28,14 @@ pub fn eject(mount: &str) -> Result<(), String> {
         return Err("ese volumen no es una memoria o disco externo conectado".into());
     }
     let out = match Os::current() {
-        Os::Macos => Command::new("diskutil").args(["eject", mount]).output(),
-        Os::Linux => Command::new("gio").args(["mount", "-e", mount]).output().or_else(|_| Command::new("umount").arg(mount).output()),
+        Os::Macos => crate::platform::command("diskutil").args(["eject", mount]).output(),
+        Os::Linux => crate::platform::command("gio").args(["mount", "-e", mount]).output().or_else(|_| crate::platform::command("umount").arg(mount).output()),
         Os::Windows => {
             let drive = mount.trim_end_matches('\\');
             let script = format!(
                 "(New-Object -ComObject Shell.Application).Namespace(17).ParseName('{drive}').InvokeVerb('Eject')"
             );
-            Command::new("powershell").args(["-NoProfile", "-NonInteractive", "-Command", &script]).output()
+            crate::platform::command("powershell").args(["-NoProfile", "-NonInteractive", "-Command", &script]).output()
         }
     }
     .map_err(|e| e.to_string())?;

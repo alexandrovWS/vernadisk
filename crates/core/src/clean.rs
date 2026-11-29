@@ -219,7 +219,7 @@ fn trash_dir() -> Option<PathBuf> {
 /// Vacía la Papelera para siempre. Devuelve los bytes liberados.
 pub fn empty_trash() -> Result<u64, String> {
     if crate::platform::Os::current() == crate::platform::Os::Windows {
-        let ok = std::process::Command::new("powershell")
+        let ok = crate::platform::command("powershell")
             .args(["-NoProfile", "-NonInteractive", "-Command", "Clear-RecycleBin -Force -ErrorAction SilentlyContinue"])
             .status()
             .map(|s| s.success())

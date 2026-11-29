@@ -53,20 +53,17 @@ pub fn open_settings() -> std::io::Result<()> {
     }
 }
 
-#[cfg(windows)]
-fn hidden(cmd: &mut std::process::Command) -> &mut std::process::Command {
-    use std::os::windows::process::CommandExt;
-    const CREATE_NO_WINDOW: u32 = 0x0800_0000;
-    cmd.creation_flags(CREATE_NO_WINDOW)
-}
-
 /// `net session` solo funciona como administrador.
 pub fn is_elevated() -> bool {
     #[cfg(windows)]
     {
-        let mut c = std::process::Command::new("net");
-        c.arg("session").stdout(std::process::Stdio::null()).stderr(std::process::Stdio::null());
-        hidden(&mut c).status().map(|s| s.success()).unwrap_or(false)
+        crate::platform::command("net")
+            .arg("session")
+            .stdout(std::process::Stdio::null())
+            .stderr(std::process::Stdio::null())
+            .status()
+            .map(|s| s.success())
+            .unwrap_or(false)
     }
     #[cfg(not(windows))]
     {
@@ -83,9 +80,13 @@ pub fn relaunch_elevated_if_possible() -> bool {
         if std::env::args().any(|a| a == ELEVATED_ARG) || is_elevated() {
             return false;
         }
-        let mut c = std::process::Command::new("schtasks");
-        c.args(["/Run", "/TN", WINDOWS_TASK]).stdout(std::process::Stdio::null()).stderr(std::process::Stdio::null());
-        hidden(&mut c).status().map(|s| s.success()).unwrap_or(false)
+        crate::platform::command("schtasks")
+            .args(["/Run", "/TN", WINDOWS_TASK])
+            .stdout(std::process::Stdio::null())
+            .stderr(std::process::Stdio::null())
+            .status()
+            .map(|s| s.success())
+            .unwrap_or(false)
     }
     #[cfg(not(windows))]
     {

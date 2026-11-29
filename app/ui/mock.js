@@ -25,7 +25,7 @@
     async listen(ev, cb) { (listeners[ev] = listeners[ev] || []).push(cb); },
     async invoke(cmd, args) {
       switch (cmd) {
-        case "app_info": return { version: "0.1.0-beta.1", os: "macos", home: H };
+        case "app_info": return { version: "0.1.0-beta.2", os: "macos", home: H };
         case "permission_status": return { os: "macos", full_disk_access: false, elevated: null };
         case "open_permission_settings": return null;
         case "get_config": return { big_file_mb: 1000, installer_min_age_days: 14, project_idle_days: 14, disabled_detectors: [], disabled_recipes: [], language: "", use_trash: false };

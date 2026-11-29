@@ -10,7 +10,6 @@
 
 use crate::platform::Os;
 use serde::{Deserialize, Serialize};
-use std::process::Command;
 
 #[derive(Serialize, Deserialize, Clone, Copy, Debug, PartialEq, Eq)]
 #[serde(rename_all = "lowercase")]
@@ -132,7 +131,7 @@ pub fn all() -> Vec<DiskHealth> {
 }
 
 fn run(cmd: &str, args: &[&str]) -> Option<Vec<u8>> {
-    let out = Command::new(cmd).args(args).output().ok()?;
+    let out = crate::platform::command(cmd).args(args).output().ok()?;
     // smartctl usa bits del código de salida para avisos: no es un error.
     if out.stdout.is_empty() {
         return None;
@@ -153,7 +152,7 @@ mod smartctl {
             "/usr/sbin/smartctl",
             r"C:\Program Files\smartmontools\bin\smartctl.exe",
         ];
-        candidates.iter().find(|c| Command::new(c).arg("--version").output().is_ok_and(|o| o.status.success())).map(|s| s.to_string())
+        candidates.iter().find(|c| crate::platform::command(c).arg("--version").output().is_ok_and(|o| o.status.success())).map(|s| s.to_string())
     }
 
     pub fn read() -> Option<Vec<DiskHealth>> {

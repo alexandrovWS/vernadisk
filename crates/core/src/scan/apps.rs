@@ -93,7 +93,7 @@ impl Detector for UnusedApps {
 
 /// Fecha de último uso según Spotlight; si no hay, la última vez que se ejecutó el binario.
 fn last_used_macos(app: &Path) -> Option<u64> {
-    let out = std::process::Command::new("mdls").args(["-raw", "-name", "kMDItemLastUsedDate"]).arg(app).output().ok()?;
+    let out = crate::platform::command("mdls").args(["-raw", "-name", "kMDItemLastUsedDate"]).arg(app).output().ok()?;
     let s = String::from_utf8_lossy(&out.stdout);
     if let Some(t) = parse_mdls_date(&s) {
         return Some(t);

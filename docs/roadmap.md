@@ -1,5 +1,8 @@
 # Hoja de ruta
 
+## v0.1.0-beta.2
+- [x] Windows: los comandos del sistema (salud del disco, particiones, memorias, Papelera) ya no abren ventanas de consola
+
 ## v0.1.0-beta.1 (primera beta)
 - [x] Inicio con botón grande de porcentaje y panel de optimización
 - [x] Salud del disco al estilo CrystalDiskInfo (macOS nativo vía IOKit, Windows, Linux y smartctl)

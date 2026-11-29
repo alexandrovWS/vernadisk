@@ -184,3 +184,47 @@ pub fn open_url(url: &str) -> std::io::Result<()> {
         Os::Linux => Command::new("xdg-open").arg(url).spawn().map(|_| ()),
     }
 }
+
+/// Crea un comando del sistema que en Windows corre **sin abrir ventana de consola**.
+/// Úsalo siempre para herramientas de consola (PowerShell, diskutil, smartctl…);
+/// las apps con ventana propia (Explorador, navegador) pueden usar `Command::new`.
+pub fn command(program: &str) -> std::process::Command {
+    #[allow(unused_mut)]
+    let mut cmd = std::process::Command::new(program);
+    #[cfg(windows)]
+    {
+        use std::os::windows::process::CommandExt;
+        const CREATE_NO_WINDOW: u32 = 0x0800_0000;
+        cmd.creation_flags(CREATE_NO_WINDOW);
+    }
+    cmd
+}
+
+#[cfg(test)]
+mod tests {
+    /// En Windows, `Command::new` abre una ventana de consola. Todo comando de
+    /// consola debe crearse con `platform::command`. Solo se permiten apps con
+    /// ventana propia (Explorador, navegador, ajustes del sistema).
+    #[test]
+    fn console_commands_use_hidden_helper() {
+        let allowed = ["\"open\"", "\"explorer\"", "\"xdg-open\"", "\"mmc\"", "\"gnome-disks\"", "\"gparted\"", "\"partitionmanager\"", "\"rundll32\"", "(program)"];
+        let src = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("src");
+        for e in walkdir::WalkDir::new(&src).into_iter().flatten().filter(|e| e.path().extension().is_some_and(|x| x == "rs")) {
+            let text = std::fs::read_to_string(e.path()).unwrap();
+            for (n, line) in text.lines().enumerate() {
+                if let Some(i) = line.find("Command::new(") {
+                    let rest = &line[i + 13..];
+                    if line.trim_start().starts_with("//") || line.contains("\"Command::new(") {
+                        continue;
+                    }
+                    assert!(
+                        allowed.iter().any(|a| rest.starts_with(a.trim_start_matches('('))),
+                        "{}:{} usa Command::new; usa platform::command para que no abra consola en Windows",
+                        e.path().display(),
+                        n + 1
+                    );
+                }
+            }
+        }
+    }
+}

@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/banner.png" alt="Vernadisk: tu disco vuelve a florecer" width="100%"></p>
 
 <p align="center">
-  <img alt="Versión" src="https://img.shields.io/badge/versi%C3%B3n-0.1.0--beta.1-f2a3b3?style=flat-square">
+  <img alt="Versión" src="https://img.shields.io/badge/versi%C3%B3n-0.1.0--beta.2-f2a3b3?style=flat-square">
   <img alt="Licencia" src="https://img.shields.io/badge/licencia-c%C3%B3digo%20visible-1f7a55?style=flat-square">
   <img alt="Plugins" src="https://img.shields.io/badge/plugins-MIT-8ce28c?style=flat-square">
   <img alt="Plataformas" src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-6ccb77?style=flat-square">
@@ -75,11 +75,11 @@ Descárgalo desde **[arcaylabs.com](https://arcaylabs.com/)** y baja el archivo 
 
 | Sistema | Archivo |
 |---|---|
-| macOS 11+ (Apple Silicon e Intel) | `Vernadisk_0.1.0-beta.1_macOS.dmg` |
-| Windows 10/11 (64 bits) | `Vernadisk_0.1.0-beta.1_Windows_x64-setup.exe` |
-| Ubuntu, Debian, Mint | `Vernadisk_0.1.0-beta.1_Linux_Ubuntu-Debian.deb` |
-| Fedora, openSUSE | `Vernadisk_0.1.0-beta.1_Linux_Fedora.rpm` |
-| Cualquier Linux | `Vernadisk_0.1.0-beta.1_Linux.AppImage` |
+| macOS 11+ (Apple Silicon e Intel) | `Vernadisk_0.1.0-beta.2_macOS.dmg` |
+| Windows 10/11 (64 bits) | `Vernadisk_0.1.0-beta.2_Windows_x64-setup.exe` |
+| Ubuntu, Debian, Mint | `Vernadisk_0.1.0-beta.2_Linux_Ubuntu-Debian.deb` |
+| Fedora, openSUSE | `Vernadisk_0.1.0-beta.2_Linux_Fedora.rpm` |
+| Cualquier Linux | `Vernadisk_0.1.0-beta.2_Linux.AppImage` |
 
 ### Permisos (una sola vez)
 
@@ -148,7 +148,7 @@ docs/            guías para la comunidad
 
 Vernadisk usa versionado semántico **MAYOR.MENOR.PARCHE**, con sufijo para las pruebas:
 
-- `0.1.0-beta.1` es la **primera beta**. Las siguientes betas serán `0.1.0-beta.2`, `-beta.3`…
+- `0.1.0-beta.1` fue la **primera beta**; `0.1.0-beta.2` es la actual. Las siguientes serán `-beta.3`, `-beta.4`…
 - `0.1.0` será la primera versión estable; `0.1.1` corrige errores; `0.2.0` agrega funciones; `1.0.0` marca el formato de recetas y la app como estables.
 
 Para publicar: actualiza la versión en `Cargo.toml`, `app/src-tauri/tauri.conf.json` y `package.json`, y sube la etiqueta `v0.1.0-beta.1`. GitHub Actions compila los instaladores y crea un borrador de release (marcado como *pre-release* si lleva sufijo).

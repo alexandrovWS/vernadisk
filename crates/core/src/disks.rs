@@ -5,7 +5,6 @@
 
 use crate::platform::Os;
 use serde::{Deserialize, Serialize};
-use std::process::Command;
 
 #[derive(Serialize, Deserialize, Clone, Debug)]
 pub struct Volume {
@@ -102,7 +101,7 @@ pub fn physical_disks() -> Result<Vec<PhysicalDisk>, String> {
 }
 
 fn run(cmd: &str, args: &[&str]) -> Result<Vec<u8>, String> {
-    let out = Command::new(cmd).args(args).output().map_err(|e| format!("{cmd}: {e}"))?;
+    let out = crate::platform::command(cmd).args(args).output().map_err(|e| format!("{cmd}: {e}"))?;
     if !out.status.success() {
         return Err(format!("{cmd} falló: {}", String::from_utf8_lossy(&out.stderr)));
     }
