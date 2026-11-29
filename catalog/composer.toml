@@ -1,0 +1,18 @@
+id = "composer-cache"
+name = "Caché de Composer (PHP)"
+description = "Paquetes de PHP descargados. Composer los vuelve a bajar cuando hacen falta."
+category = "dev"
+safety = "safe"
+author = "Comunidad Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Caches/composer"
+
+[[target]]
+os = ["linux"]
+path = "$XDG_CACHE_HOME/composer"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/Composer"

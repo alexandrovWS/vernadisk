@@ -1,0 +1,20 @@
+id = "brave-cache"
+name = "Caché de Brave"
+description = "Copias temporales de páginas web. Brave las vuelve a descargar. No cierra tus sesiones."
+category = "cache"
+safety = "safe"
+preselect = false
+processes = ["Brave Browser", "brave"]
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Caches/BraveSoftware/Brave-Browser"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/BraveSoftware/Brave-Browser/User Data/*/Cache"
+
+[[target]]
+os = ["linux"]
+path = "$XDG_CACHE_HOME/BraveSoftware/Brave-Browser"

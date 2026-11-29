@@ -1,0 +1,13 @@
+id = "xcode-device-support"
+name = "Soporte de versiones viejas de iOS (Xcode)"
+description = "Xcode guarda una copia de cada versión de iOS de los iPhone que conectaste. Se conservan las 2 más nuevas."
+category = "old-versions"
+safety = "safe"
+processes = ["Xcode"]
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Developer/Xcode/iOS DeviceSupport"
+mode = "old-versions"
+keep = 2

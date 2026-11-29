@@ -1,0 +1,24 @@
+id = "chrome-cache"
+name = "Caché de Google Chrome"
+description = "Copias temporales de páginas, imágenes y videos. Chrome las vuelve a descargar cuando las necesita. Tus sesiones, contraseñas e historial no se tocan."
+category = "cache"
+safety = "safe"
+preselect = false
+processes = ["Google Chrome", "chrome"]
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Caches/Google/Chrome"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/Google/Chrome/User Data/*/Cache"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/Google/Chrome/User Data/*/Code Cache"
+
+[[target]]
+os = ["linux"]
+path = "$XDG_CACHE_HOME/google-chrome"

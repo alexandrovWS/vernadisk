@@ -1,0 +1,14 @@
+id = "uv-cache"
+name = "Caché de uv (Python)"
+description = "Paquetes y versiones de Python descargados por uv. Se vuelven a bajar cuando hacen falta."
+category = "dev"
+safety = "safe"
+author = "Vernadisk"
+
+[[target]]
+os = ["macos", "linux"]
+path = "$XDG_CACHE_HOME/uv"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/uv/cache"

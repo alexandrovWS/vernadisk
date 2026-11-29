@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vernadisk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect x="1" y="1" width="30" height="30" rx="8" fill="var(--brand)"/>
+        <circle cx="16" cy="19" r="8.5" fill="var(--cream)"/>
+        <circle cx="16" cy="19" r="1.8" fill="var(--brand-strong)"/>
+        <path d="M16 17.5 C16 14 16.6 11 16.4 8.5" stroke="var(--brand-strong)" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+        <path d="M16.6 10 C18.5 6.8 21.5 6.6 23.5 6.8 C22.6 9.5 20.6 11 16.8 10.8 Z" fill="var(--leaf)"/>
+        <path d="M16.2 11.2 C14.6 8.6 12.2 8.4 10.6 8.6 C11.4 10.8 13 12 16 11.8 Z" fill="var(--leaf-2)"/>
+      </svg>
+      <span class="brand-name">Vernadisk</span>
+      <span class="beta-tag" id="beta-tag" title="Primera beta">Beta</span>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Secciones">
+      <button role="tab" class="tab" data-view="home" aria-selected="true" data-i18n="nav.home">Inicio</button>
+      <button role="tab" class="tab" data-view="clean" aria-selected="false" data-i18n="nav.clean">Limpiar</button>
+      <button role="tab" class="tab" data-view="disks" aria-selected="false" data-i18n="nav.disks">Discos</button>
+      <button role="tab" class="tab" data-view="plugins" aria-selected="false" data-i18n="nav.plugins">Plugins</button>
+      <button role="tab" class="tab" data-view="history" aria-selected="false" data-i18n="nav.history">Historial</button>
+    </nav>
+    <button class="icon-btn" id="settings-btn" data-i18n-title="settings.title" title="Ajustes">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M19.4 13.5a7.7 7.7 0 0 0 0-3l2-1.5-2-3.4-2.3 1a7.6 7.6 0 0 0-2.6-1.5L14 2.5h-4l-.5 2.6a7.6 7.6 0 0 0-2.6 1.5l-2.3-1-2 3.4 2 1.5a7.7 7.7 0 0 0 0 3l-2 1.5 2 3.4 2.3-1a7.6 7.6 0 0 0 2.6 1.5l.5 2.6h4l.5-2.6a7.6 7.6 0 0 0 2.6-1.5l2.3 1 2-3.4-2-1.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    </button>
+  </header>
+
+  <main id="main">
+    <section id="view-home" class="view"></section>
+    <section id="view-clean" class="view" aria-live="polite" hidden></section>
+    <section id="view-disks" class="view" hidden></section>
+    <section id="view-plugins" class="view" hidden></section>
+    <section id="view-history" class="view" hidden></section>
+  </main>
+
+  <footer class="credit"><button type="button" id="credit-link" title="arcaylabs.com"><span>Designed by</span> <svg class="credit-logo" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"> <path d="M12.5 45A6 6 0 0 1 13.8 35.2A7 7 0 0 1 21.2 26.6A7.4 7.4 0 0 1 32 23.4A7.4 7.4 0 0 1 42.8 26.6A7 7 0 0 1 50.2 35.2A6 6 0 0 1 51.5 45" stroke="currentColor" stroke-width="2.9"/> <path d="M32 23.6V28.4" stroke="currentColor" stroke-width="2.4"/> <path d="M32 45V38.2M32 38.2L26.4 32.6M32 38.2L37.6 32.6M32 42H24.6L21.8 39.2M32 42H39.4L42.2 39.2" stroke="currentColor" stroke-width="2.2"/> <g fill="currentColor"><circle cx="26.4" cy="32.6" r="2.2"/><circle cx="37.6" cy="32.6" r="2.2"/><circle cx="21.8" cy="39.2" r="2.2"/><circle cx="42.2" cy="39.2" r="2.2"/></g> <circle cx="32" cy="38.2" r="2.9" fill="currentColor"/> <path d="M7.5 47.5H56.5L51 56.5H13Z" fill="currentColor"/> </svg> <strong>ARCAYLABS</strong></button></footer>
+
+  <div id="footer-bar" class="footer-bar" hidden></div>
+  <div id="modal-root"></div>
+
+  <script src="i18n.js"></script>
+  <script src="mock.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

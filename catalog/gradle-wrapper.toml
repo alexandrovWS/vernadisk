@@ -1,0 +1,12 @@
+id = "gradle-wrapper-old"
+name = "Versiones viejas de Gradle"
+description = "Gradle descarga una copia completa por cada versión que usaron tus proyectos. Se conservan las 2 más nuevas."
+category = "old-versions"
+safety = "safe"
+processes = ["java", "studio"]
+author = "Comunidad Vernadisk"
+
+[[target]]
+path = "~/.gradle/wrapper/dists"
+mode = "old-versions"
+keep = 2

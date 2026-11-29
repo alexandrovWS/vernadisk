@@ -1,0 +1,18 @@
+id = "pip-cache"
+name = "Caché de pip (Python)"
+description = "Paquetes de Python descargados. pip los vuelve a bajar si los necesitas."
+category = "dev"
+safety = "safe"
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Caches/pip"
+
+[[target]]
+os = ["linux"]
+path = "$XDG_CACHE_HOME/pip"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/pip/Cache"

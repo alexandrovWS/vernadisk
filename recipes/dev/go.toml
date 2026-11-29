@@ -1,0 +1,18 @@
+id = "go-build-cache"
+name = "Caché de compilación de Go"
+description = "Resultados intermedios de compilar programas en Go. Se regeneran al compilar."
+category = "dev"
+safety = "safe"
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Caches/go-build"
+
+[[target]]
+os = ["linux"]
+path = "$XDG_CACHE_HOME/go-build"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/go-build"

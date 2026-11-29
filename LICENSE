@@ -1,0 +1,69 @@
+LICENCIA DE CÓDIGO VISIBLE DE VERNADISK
+Versión 1.0 — 29 de noviembre de 2026
+
+Copyright © 2026 ARCAYLABS (https://arcaylabs.com/). Todos los derechos reservados,
+salvo los que esta licencia concede expresamente.
+
+"El Software" es Vernadisk: su código fuente, binarios, interfaz, textos, íconos,
+diseño y documentación, excepto las carpetas `recipes/` y `catalog/`, que tienen
+su propia licencia (ver más abajo).
+
+1. LO QUE SÍ PUEDES HACER
+   a) Descargar y usar las versiones oficiales del Software, gratis, en cualquier
+      número de computadoras, para uso personal, educativo o en tu trabajo.
+   b) Leer y estudiar el código fuente.
+   c) Compilar el Software en tu propia computadora para probarlo o revisarlo.
+   d) Hacer una copia (fork) en GitHub con el único fin de proponer cambios al
+      repositorio oficial mediante pull requests.
+   e) Crear, usar y compartir plugins y recetas (ver sección 4).
+
+2. LO QUE NO PUEDES HACER sin permiso por escrito de ARCAYLABS
+   a) Redistribuir el Software, completo o en partes, modificado o sin modificar,
+      fuera del repositorio oficial y de los canales oficiales de descarga.
+   b) Publicar, distribuir o vender versiones modificadas, derivadas o "mods" del
+      Software, ni aplicaciones basadas en su código.
+   c) Usar los nombres "Vernadisk" o "ARCAYLABS", sus logotipos o su identidad
+      visual para otro producto, o de forma que sugiera respaldo de ARCAYLABS.
+   d) Vender, alquilar o sublicenciar el Software, ni ofrecerlo como servicio.
+   e) Quitar o alterar los avisos de copyright, de licencia o "Designed by ARCAYLABS".
+
+3. CONTRIBUCIONES
+   Al enviar una contribución (pull request, issue, receta, plugin o cualquier
+   otro material) declaras que tienes derecho a hacerlo y concedes a ARCAYLABS una
+   licencia perpetua, mundial, gratuita, no exclusiva e irrevocable para usarla,
+   modificarla, distribuirla y sublicenciarla como parte del Software o de forma
+   independiente. Conservas los derechos sobre tu contribución.
+
+4. RECETAS Y PLUGINS (`recipes/` y `catalog/`)
+   Los archivos de esas carpetas se publican bajo la licencia MIT (ver
+   `recipes/LICENSE` y `catalog/LICENSE`), para que la comunidad pueda crearlos,
+   compartirlos y reutilizarlos libremente.
+
+5. SIN GARANTÍA
+   EL SOFTWARE SE ENTREGA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O
+   IMPLÍCITA. Vernadisk borra archivos según lo que la persona elige; haz
+   respaldos de lo importante. EN NINGÚN CASO ARCAYLABS NI LOS CONTRIBUIDORES
+   SERÁN RESPONSABLES POR PÉRDIDA DE DATOS, DAÑOS O RECLAMACIONES DERIVADOS DEL
+   USO DEL SOFTWARE.
+
+6. TERMINACIÓN
+   Si incumples esta licencia, tus derechos bajo ella terminan automáticamente.
+
+7. COMPONENTES DE TERCEROS
+   El Software usa librerías de código abierto con sus propias licencias (MIT,
+   Apache-2.0 y similares), que se respetan y no se ven afectadas por esta licencia.
+
+Para permisos especiales: https://arcaylabs.com/
+
+---------------------------------------------------------------------------------
+ENGLISH SUMMARY (the Spanish text above prevails)
+
+Vernadisk Source-Available License 1.0 — Copyright © 2026 ARCAYLABS. All rights
+reserved except as granted. You may use the official builds for free, read and
+study the source, build it locally for evaluation, fork on GitHub only to submit
+pull requests, and create and share plugins/recipes. You may NOT redistribute the
+software or modified versions, publish forks or "mods", use the Vernadisk or
+ARCAYLABS names or logos, sell or sublicense it, or remove attribution, without
+written permission. Contributions grant ARCAYLABS a perpetual, irrevocable license
+to use them. Files in `recipes/` and `catalog/` are MIT-licensed. Provided "AS IS",
+without warranty; no liability for data loss.

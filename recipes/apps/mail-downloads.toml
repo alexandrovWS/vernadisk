@@ -1,0 +1,12 @@
+id = "apple-mail-downloads"
+name = "Adjuntos abiertos en Mail"
+description = "Copias de adjuntos que abriste desde Mail. Los originales siguen en tus correos."
+category = "cache"
+safety = "safe"
+processes = ["Mail"]
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Containers/com.apple.mail/Data/Library/Mail Downloads"
+min_age_days = 7

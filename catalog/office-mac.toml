@@ -1,0 +1,23 @@
+id = "office-mac-caches"
+name = "Cachés de Microsoft Office"
+description = "Plantillas, fuentes y vistas previas temporales de Word, Excel, PowerPoint y Outlook. Tus documentos no se tocan."
+category = "cache"
+safety = "safe"
+processes = ["Microsoft Word", "Microsoft Excel", "Microsoft PowerPoint", "Microsoft Outlook"]
+author = "Comunidad Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Containers/com.microsoft.Word/Data/Library/Caches"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Containers/com.microsoft.Excel/Data/Library/Caches"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Containers/com.microsoft.Powerpoint/Data/Library/Caches"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Containers/com.microsoft.Outlook/Data/Library/Caches"

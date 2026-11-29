@@ -1,0 +1,13 @@
+# Se procesa al final (zz-): las recetas específicas reclaman sus carpetas primero.
+id = "macos-other-caches"
+name = "Otras cachés de apps"
+description = "Cachés de otras apps de tu Mac. Las apps las regeneran, aunque pueden tardar un poco más la primera vez que las abras."
+category = "cache"
+safety = "review"
+preselect = false
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Caches"
+exclude = ["com.apple.HomeKit", "com.apple.Safari", "CloudKit", "com.apple.akd", "com.apple.ap.adprivacyd", "FamilyCircle", "com.apple.containermanagerd", "com.apple.findmy.fmipcore", "com.apple.passd"]

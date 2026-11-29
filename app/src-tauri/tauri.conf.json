@@ -1,0 +1,71 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Vernadisk",
+  "version": "0.1.0-beta.1",
+  "identifier": "org.vernadisk.app",
+  "build": {
+    "frontendDist": "../ui"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "Vernadisk",
+        "width": 1120,
+        "height": 780,
+        "minWidth": 380,
+        "minHeight": 560,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "app",
+      "dmg",
+      "nsis",
+      "deb",
+      "rpm",
+      "appimage"
+    ],
+    "category": "Utility",
+    "shortDescription": "Limpia y entiende tu disco",
+    "longDescription": "Vernadisk analiza tu disco, te dice qué se puede borrar y qué no, y lo limpia con un guardián de seguridad. Gratis, con plugins de la comunidad. Designed by ARCAYLABS.",
+    "license": "Licencia de código visible de Vernadisk",
+    "copyright": "© 2026 ARCAYLABS y la comunidad de Vernadisk",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "macOS": {
+      "minimumSystemVersion": "11.0"
+    },
+    "linux": {
+      "deb": {
+        "section": "utils"
+      }
+    },
+    "windows": {
+      "nsis": {
+        "installMode": "perMachine",
+        "installerHooks": "./windows/hooks.nsh",
+        "languages": [
+          "Spanish",
+          "English"
+        ],
+        "displayLanguageSelector": false
+      }
+    },
+    "publisher": "ARCAYLABS",
+    "homepage": "https://arcaylabs.com/",
+    "licenseFile": "../../LICENSE"
+  }
+}

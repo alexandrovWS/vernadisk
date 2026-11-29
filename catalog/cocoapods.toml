@@ -1,0 +1,10 @@
+id = "cocoapods-cache"
+name = "Caché de CocoaPods"
+description = "Librerías de iOS descargadas por CocoaPods. Se vuelven a bajar con «pod install»."
+category = "dev"
+safety = "safe"
+author = "Comunidad Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Caches/CocoaPods"

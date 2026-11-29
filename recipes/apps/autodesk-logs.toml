@@ -1,0 +1,16 @@
+id = "autodesk-logs"
+name = "Registros de Autodesk"
+description = "Archivos de registro de los programas de Autodesk. Solo sirven para soporte técnico."
+category = "logs"
+safety = "safe"
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Application Support/Autodesk/Identity Services/Log"
+min_age_days = 7
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/Autodesk/Identity Services/Log"
+min_age_days = 7

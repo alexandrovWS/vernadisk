@@ -1,0 +1,23 @@
+id = "slack-cache"
+name = "Caché de Slack"
+description = "Archivos e imágenes vistos en Slack. Se vuelven a descargar. No cierra tu sesión."
+category = "cache"
+safety = "safe"
+processes = ["Slack"]
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Application Support/Slack/Cache"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Containers/com.tinyspeck.slackmacgap/Data/Library/Application Support/Slack/Cache"
+
+[[target]]
+os = ["windows"]
+path = "%APPDATA%/Slack/Cache"
+
+[[target]]
+os = ["linux"]
+path = "~/.config/Slack/Cache"

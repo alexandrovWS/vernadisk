@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = ["crates/core", "crates/cli", "app/src-tauri"]
+
+[workspace.package]
+version = "0.1.0-beta.1"
+edition = "2021"
+license-file = "LICENSE"
+repository = "https://github.com/alexandrovWS/vernadisk"
+authors = ["ARCAYLABS <https://arcaylabs.com>", "Vernadisk contributors"]
+homepage = "https://arcaylabs.com/"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+opt-level = "s"

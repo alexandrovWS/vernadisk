@@ -1,0 +1,15 @@
+id = "xcode-derived-data"
+name = "Datos derivados de Xcode"
+description = "Compilaciones intermedias de proyectos de Xcode. Se regeneran la próxima vez que compilas."
+category = "dev"
+safety = "safe"
+processes = ["Xcode"]
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Developer/Xcode/DerivedData"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Developer/CoreSimulator/Caches"

@@ -1,0 +1,12 @@
+id = "ollama-models"
+name = "Modelos de Ollama"
+description = "Modelos de IA local. Si los borras, tendrás que volver a descargarlos con «ollama pull»."
+category = "dev"
+safety = "review"
+preselect = false
+processes = ["ollama", "Ollama"]
+author = "Vernadisk"
+
+[[target]]
+path = "~/.ollama/models"
+mode = "whole"

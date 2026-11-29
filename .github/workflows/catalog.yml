@@ -1,0 +1,32 @@
+name: Catálogo de la tienda
+
+# Cuando alguien publica un plugin (agrega un .toml a catalog/), este robot lo
+# valida y regenera catalog/index.json. La app lee ese índice cuando hay internet.
+on:
+  pull_request:
+    paths: ["catalog/**"]
+  push:
+    branches: [main]
+    paths: ["catalog/**.toml"]
+
+permissions:
+  contents: write
+
+jobs:
+  index:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: swatinem/rust-cache@v2
+      - name: Validar plugins y generar índice
+        run: cargo run -q -p vernadisk-cli -- catalog-index catalog > catalog/index.json
+      - name: Publicar índice actualizado
+        if: github.event_name == 'push'
+        run: |
+          if git diff --quiet catalog/index.json; then echo "Sin cambios"; exit 0; fi
+          git config user.name "vernadisk-bot"
+          git config user.email "vernadisk-bot@users.noreply.github.com"
+          git add catalog/index.json
+          git commit -m "Actualizar catálogo de la tienda"
+          git push

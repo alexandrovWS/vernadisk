@@ -1,0 +1,18 @@
+id = "pnpm-store"
+name = "Almacén de pnpm"
+description = "Paquetes de JavaScript que pnpm comparte entre proyectos. Se vuelven a bajar, pero la próxima instalación tardará más."
+category = "dev"
+safety = "review"
+author = "Comunidad Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/pnpm/store"
+
+[[target]]
+os = ["linux"]
+path = "$XDG_DATA_HOME/pnpm/store"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/pnpm/store"

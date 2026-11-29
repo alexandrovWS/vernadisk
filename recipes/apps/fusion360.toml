@@ -1,0 +1,19 @@
+id = "fusion360-old-versions"
+name = "Versiones viejas de Autodesk Fusion"
+description = "Fusion guarda la versión anterior completa cada vez que se actualiza (unos 11 GB). Se conserva la versión que usas ahora."
+category = "old-versions"
+safety = "safe"
+processes = ["Autodesk Fusion", "Fusion360", "FusionLauncher"]
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Application Support/Autodesk/webdeploy/production"
+mode = "old-versions"
+keep = 1
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/Autodesk/webdeploy/production"
+mode = "old-versions"
+keep = 1

@@ -1,0 +1,16 @@
+id = "temp-files"
+name = "Archivos temporales"
+description = "Archivos que los programas crean mientras trabajan y olvidan borrar. Solo se proponen los que llevan más de 3 días sin usarse."
+category = "cache"
+safety = "safe"
+author = "Vernadisk"
+
+[[target]]
+os = ["windows"]
+path = "%TEMP%"
+min_age_days = 3
+
+[[target]]
+os = ["linux"]
+path = "/tmp"
+min_age_days = 3

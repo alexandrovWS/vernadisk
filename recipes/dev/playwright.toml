@@ -1,0 +1,18 @@
+id = "playwright-browsers"
+name = "Navegadores de Playwright"
+description = "Navegadores que Playwright descarga para pruebas automáticas. Se vuelven a bajar con «npx playwright install»."
+category = "dev"
+safety = "review"
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Caches/ms-playwright"
+
+[[target]]
+os = ["linux"]
+path = "$XDG_CACHE_HOME/ms-playwright"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/ms-playwright"

@@ -1,0 +1,14 @@
+id = "bun-cache"
+name = "Caché de Bun"
+description = "Paquetes de JavaScript descargados por Bun. Se vuelven a bajar con «bun install»."
+category = "dev"
+safety = "safe"
+author = "Comunidad Vernadisk"
+
+[[target]]
+os = ["macos", "linux"]
+path = "~/.bun/install/cache"
+
+[[target]]
+os = ["windows"]
+path = "%USERPROFILE%/.bun/install/cache"

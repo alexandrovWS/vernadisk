@@ -1,0 +1,19 @@
+id = "capcut-cache"
+name = "Caché de CapCut"
+description = "Miniaturas, ondas de audio y efectos descargados. CapCut los regenera. Tus proyectos no se tocan."
+category = "cache"
+safety = "safe"
+processes = ["CapCut"]
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Movies/CapCut/User Data/Cache"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Containers/com.lemon.lvoverseas/Data/Movies/CapCut/User Data/Cache"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/CapCut/User Data/Cache"

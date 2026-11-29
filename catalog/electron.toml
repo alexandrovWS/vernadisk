@@ -1,0 +1,22 @@
+id = "electron-build-caches"
+name = "Cachés de Electron (desarrollo)"
+description = "Versiones de Electron que descargan electron-builder y electron-forge al compilar apps. Se vuelven a bajar al compilar."
+category = "dev"
+safety = "safe"
+author = "Comunidad Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Caches/electron"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Caches/electron-builder"
+
+[[target]]
+os = ["linux"]
+path = "$XDG_CACHE_HOME/electron"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/electron/Cache"

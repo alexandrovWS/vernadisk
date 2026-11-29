@@ -1,0 +1,18 @@
+id = "puppeteer-browsers"
+name = "Navegadores viejos de Puppeteer"
+description = "Puppeteer descarga un Chrome por cada versión. Se conserva solo el más nuevo."
+category = "old-versions"
+safety = "safe"
+author = "Vernadisk"
+
+[[target]]
+os = ["macos", "linux"]
+path = "~/.cache/puppeteer/*"
+mode = "old-versions"
+keep = 1
+
+[[target]]
+os = ["windows"]
+path = "%USERPROFILE%/.cache/puppeteer/*"
+mode = "old-versions"
+keep = 1

@@ -1,0 +1,20 @@
+id = "edge-cache"
+name = "Caché de Microsoft Edge"
+description = "Copias temporales de páginas web. Edge las vuelve a descargar. No cierra tus sesiones."
+category = "cache"
+safety = "safe"
+preselect = false
+processes = ["Microsoft Edge", "msedge"]
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Caches/Microsoft Edge"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/Microsoft/Edge/User Data/*/Cache"
+
+[[target]]
+os = ["linux"]
+path = "$XDG_CACHE_HOME/microsoft-edge"

@@ -1,0 +1,18 @@
+name: Publicar un plugin (sin usar git)
+description: Pega tu receta y el equipo la sube a la tienda por ti.
+labels: [plugin]
+body:
+  - type: markdown
+    attributes:
+      value: "¿No usas GitHub? Pega aquí tu archivo `.toml`. Valídalo antes con `vernadisk recipe-check`."
+  - type: textarea
+    id: receta
+    attributes:
+      label: Receta (.toml)
+      render: toml
+    validations:
+      required: true
+  - type: input
+    id: probado
+    attributes:
+      label: ¿En qué sistema lo probaste?

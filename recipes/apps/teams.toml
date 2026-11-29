@@ -1,0 +1,11 @@
+id = "teams-cache"
+name = "Caché de Microsoft Teams"
+description = "Imágenes y datos temporales de Teams. Se vuelven a descargar."
+category = "cache"
+safety = "safe"
+processes = ["Microsoft Teams", "ms-teams"]
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Containers/com.microsoft.teams2/Data/Library/Caches"

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSDesktopFolderUsageDescription</key>
+  <string>Vernadisk revisa tu Escritorio para encontrar duplicados y archivos pesados. Analizar no borra nada.</string>
+  <key>NSDocumentsFolderUsageDescription</key>
+  <string>Vernadisk revisa Documentos para encontrar duplicados y archivos pesados. Analizar no borra nada.</string>
+  <key>NSDownloadsFolderUsageDescription</key>
+  <string>Vernadisk revisa Descargas para encontrar instaladores viejos y copias repetidas. Analizar no borra nada.</string>
+  <key>NSRemovableVolumesUsageDescription</key>
+  <string>Vernadisk muestra el espacio de tus discos externos.</string>
+  <key>NSNetworkVolumesUsageDescription</key>
+  <string>Vernadisk muestra el espacio de tus discos de red.</string>
+</dict>
+</plist>

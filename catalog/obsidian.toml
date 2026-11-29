@@ -1,0 +1,19 @@
+id = "obsidian-cache"
+name = "Caché de Obsidian"
+description = "Imágenes y datos temporales de la app de Obsidian. Tus notas no se tocan."
+category = "cache"
+safety = "safe"
+processes = ["Obsidian"]
+author = "Comunidad Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Application Support/obsidian/Cache"
+
+[[target]]
+os = ["windows"]
+path = "%APPDATA%/obsidian/Cache"
+
+[[target]]
+os = ["linux"]
+path = "~/.config/obsidian/Cache"

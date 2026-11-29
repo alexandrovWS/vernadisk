@@ -1,0 +1,14 @@
+id = "npm-cache"
+name = "Caché de npm"
+description = "Paquetes de JavaScript descargados. npm los vuelve a bajar si un proyecto los pide."
+category = "dev"
+safety = "safe"
+author = "Vernadisk"
+
+[[target]]
+os = ["macos", "linux"]
+path = "~/.npm/_cacache"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/npm-cache/_cacache"

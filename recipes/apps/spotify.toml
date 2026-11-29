@@ -1,0 +1,20 @@
+id = "spotify-cache"
+name = "Caché de Spotify"
+description = "Portadas y canciones guardadas temporalmente al escuchar. Spotify las vuelve a descargar. No cierra tu sesión ni borra tus descargas sin conexión."
+category = "cache"
+safety = "safe"
+preselect = false
+processes = ["Spotify"]
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Caches/com.spotify.client"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/Spotify/Data"
+
+[[target]]
+os = ["linux"]
+path = "$XDG_CACHE_HOME/spotify/Data"

@@ -1,0 +1,19 @@
+id = "unity-cache"
+name = "Caché de Unity"
+description = "Paquetes y recursos que Unity guarda para todos tus proyectos. Se vuelven a descargar al abrirlos."
+category = "dev"
+safety = "safe"
+processes = ["Unity", "Unity Hub"]
+author = "Comunidad Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Unity/cache"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/Unity/cache"
+
+[[target]]
+os = ["linux"]
+path = "~/.config/unity3d/cache"

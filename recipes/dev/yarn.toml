@@ -1,0 +1,18 @@
+id = "yarn-cache"
+name = "Caché de Yarn"
+description = "Paquetes de JavaScript descargados por Yarn. Se vuelven a bajar cuando hacen falta."
+category = "dev"
+safety = "safe"
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Caches/Yarn"
+
+[[target]]
+os = ["linux"]
+path = "$XDG_CACHE_HOME/yarn"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/Yarn/Cache"

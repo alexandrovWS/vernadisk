@@ -1,0 +1,323 @@
+{
+  "format": 1,
+  "generated": null,
+  "plugins": [
+    {
+      "id": "arduino-staging",
+      "name": "Descargas ya instaladas de Arduino",
+      "description": "Archivos .zip de placas y librerías que Arduino IDE ya instaló. Solo sirven para reinstalar.",
+      "author": "Comunidad Vernadisk",
+      "category": "installers",
+      "safety": "safe",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "paths": [
+        "~/Library/Arduino15/staging",
+        "%LOCALAPPDATA%/Arduino15/staging",
+        "~/.arduino15/staging"
+      ],
+      "file": "arduino.toml",
+      "sha256": "86183bd99c45ab2d77b231ae19803e14cd7bdfab1ef29b69330aa7168ec2e43a",
+      "updated": null
+    },
+    {
+      "id": "bun-cache",
+      "name": "Caché de Bun",
+      "description": "Paquetes de JavaScript descargados por Bun. Se vuelven a bajar con «bun install».",
+      "author": "Comunidad Vernadisk",
+      "category": "dev",
+      "safety": "safe",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "paths": [
+        "~/.bun/install/cache",
+        "%USERPROFILE%/.bun/install/cache"
+      ],
+      "file": "bun.toml",
+      "sha256": "260ffcdb95bf64f295aa260aa20bc0dcdef3592386a417365c0f9799afc5dc23",
+      "updated": null
+    },
+    {
+      "id": "cocoapods-cache",
+      "name": "Caché de CocoaPods",
+      "description": "Librerías de iOS descargadas por CocoaPods. Se vuelven a bajar con «pod install».",
+      "author": "Comunidad Vernadisk",
+      "category": "dev",
+      "safety": "safe",
+      "os": [
+        "macos"
+      ],
+      "paths": [
+        "~/Library/Caches/CocoaPods"
+      ],
+      "file": "cocoapods.toml",
+      "sha256": "111bf110e7613ae68f25b841853635bf50d710c3c5f11a4df96e4e43c1035f83",
+      "updated": null
+    },
+    {
+      "id": "composer-cache",
+      "name": "Caché de Composer (PHP)",
+      "description": "Paquetes de PHP descargados. Composer los vuelve a bajar cuando hacen falta.",
+      "author": "Comunidad Vernadisk",
+      "category": "dev",
+      "safety": "safe",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "paths": [
+        "~/Library/Caches/composer",
+        "$XDG_CACHE_HOME/composer",
+        "%LOCALAPPDATA%/Composer"
+      ],
+      "file": "composer.toml",
+      "sha256": "5c3b449d483bc442f2fddfa6d5b7e87003de4ccac439cd6c62545dc86cc3a4ac",
+      "updated": null
+    },
+    {
+      "id": "conda-pkgs",
+      "name": "Paquetes descargados de Conda",
+      "description": "Copias de paquetes de Python que Conda guarda después de instalar. Es lo mismo que limpia «conda clean».",
+      "author": "Comunidad Vernadisk",
+      "category": "dev",
+      "safety": "review",
+      "os": [],
+      "paths": [
+        "~/miniconda3/pkgs",
+        "~/anaconda3/pkgs",
+        "~/miniforge3/pkgs"
+      ],
+      "file": "conda.toml",
+      "sha256": "bccb2fa04963b96458cf8a09d5fbfcce9cddf4c83adde0ee1e0f39a73fec2cc8",
+      "updated": null
+    },
+    {
+      "id": "deno-cache",
+      "name": "Caché de Deno",
+      "description": "Módulos de JavaScript y TypeScript descargados por Deno. Se vuelven a bajar al ejecutar tus proyectos.",
+      "author": "Comunidad Vernadisk",
+      "category": "dev",
+      "safety": "safe",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "paths": [
+        "~/Library/Caches/deno",
+        "$XDG_CACHE_HOME/deno",
+        "%LOCALAPPDATA%/deno"
+      ],
+      "file": "deno.toml",
+      "sha256": "2a72784de973e2a8c1b108a4718b6aecb213e8c24a05402101b44e90a39b478d",
+      "updated": null
+    },
+    {
+      "id": "electron-build-caches",
+      "name": "Cachés de Electron (desarrollo)",
+      "description": "Versiones de Electron que descargan electron-builder y electron-forge al compilar apps. Se vuelven a bajar al compilar.",
+      "author": "Comunidad Vernadisk",
+      "category": "dev",
+      "safety": "safe",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "paths": [
+        "~/Library/Caches/electron",
+        "~/Library/Caches/electron-builder",
+        "$XDG_CACHE_HOME/electron",
+        "%LOCALAPPDATA%/electron/Cache"
+      ],
+      "file": "electron.toml",
+      "sha256": "6df5773cd1b0e7462226586db9a4dba89439ff5079eba9b81d39b684a3865a80",
+      "updated": null
+    },
+    {
+      "id": "gradle-wrapper-old",
+      "name": "Versiones viejas de Gradle",
+      "description": "Gradle descarga una copia completa por cada versión que usaron tus proyectos. Se conservan las 2 más nuevas.",
+      "author": "Comunidad Vernadisk",
+      "category": "old-versions",
+      "safety": "safe",
+      "os": [],
+      "paths": [
+        "~/.gradle/wrapper/dists"
+      ],
+      "file": "gradle-wrapper.toml",
+      "sha256": "0908b94e203b568be5b5be89ed7fd975887c88ec5345af7e5cd6c91466ea85a4",
+      "updated": null
+    },
+    {
+      "id": "homebrew-cache",
+      "name": "Caché de Homebrew",
+      "description": "Instaladores de programas descargados por Homebrew. Se vuelven a bajar si los necesitas.",
+      "author": "Comunidad Vernadisk",
+      "category": "dev",
+      "safety": "safe",
+      "os": [
+        "macos",
+        "linux"
+      ],
+      "paths": [
+        "~/Library/Caches/Homebrew",
+        "$XDG_CACHE_HOME/Homebrew"
+      ],
+      "file": "homebrew.toml",
+      "sha256": "cb54375ab7bb5dfcf39e092a96e015f793931f5a86af48a231d0aa89adbc1fb1",
+      "updated": null
+    },
+    {
+      "id": "jetbrains-old-caches",
+      "name": "Cachés de versiones viejas de JetBrains",
+      "description": "IntelliJ, PyCharm, Android Studio y compañía dejan cachés de cada versión anterior. Se conserva la más nueva de cada uno.",
+      "author": "Comunidad Vernadisk",
+      "category": "old-versions",
+      "safety": "safe",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "paths": [
+        "~/Library/Caches/JetBrains",
+        "%LOCALAPPDATA%/JetBrains",
+        "$XDG_CACHE_HOME/JetBrains"
+      ],
+      "file": "jetbrains.toml",
+      "sha256": "7a5d36e3b4d6e3147f48fc20dc6c771912f41c2dea2fde994eb9c3b4999d8d0c",
+      "updated": null
+    },
+    {
+      "id": "notion-cache",
+      "name": "Caché de Notion",
+      "description": "Imágenes y páginas guardadas temporalmente por la app de Notion. Tus páginas están en la nube y no se tocan.",
+      "author": "Comunidad Vernadisk",
+      "category": "cache",
+      "safety": "safe",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "paths": [
+        "~/Library/Application Support/Notion/Cache",
+        "%APPDATA%/Notion/Cache"
+      ],
+      "file": "notion.toml",
+      "sha256": "751e2d2a162ad5068999c0c107219968389c21d509c14373d78de1a4ec8aac5d",
+      "updated": null
+    },
+    {
+      "id": "obsidian-cache",
+      "name": "Caché de Obsidian",
+      "description": "Imágenes y datos temporales de la app de Obsidian. Tus notas no se tocan.",
+      "author": "Comunidad Vernadisk",
+      "category": "cache",
+      "safety": "safe",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "paths": [
+        "~/Library/Application Support/obsidian/Cache",
+        "%APPDATA%/obsidian/Cache",
+        "~/.config/obsidian/Cache"
+      ],
+      "file": "obsidian.toml",
+      "sha256": "c8db0d54e08682a9ce20dac308d12899ce880f61297a8d8c723a06ecd96a7b16",
+      "updated": null
+    },
+    {
+      "id": "office-mac-caches",
+      "name": "Cachés de Microsoft Office",
+      "description": "Plantillas, fuentes y vistas previas temporales de Word, Excel, PowerPoint y Outlook. Tus documentos no se tocan.",
+      "author": "Comunidad Vernadisk",
+      "category": "cache",
+      "safety": "safe",
+      "os": [
+        "macos"
+      ],
+      "paths": [
+        "~/Library/Containers/com.microsoft.Word/Data/Library/Caches",
+        "~/Library/Containers/com.microsoft.Excel/Data/Library/Caches",
+        "~/Library/Containers/com.microsoft.Powerpoint/Data/Library/Caches",
+        "~/Library/Containers/com.microsoft.Outlook/Data/Library/Caches"
+      ],
+      "file": "office-mac.toml",
+      "sha256": "42346ed616354a36d59f413645f28262d1b36000ba97926fd73737fbe625c56b",
+      "updated": null
+    },
+    {
+      "id": "pnpm-store",
+      "name": "Almacén de pnpm",
+      "description": "Paquetes de JavaScript que pnpm comparte entre proyectos. Se vuelven a bajar, pero la próxima instalación tardará más.",
+      "author": "Comunidad Vernadisk",
+      "category": "dev",
+      "safety": "review",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "paths": [
+        "~/Library/pnpm/store",
+        "$XDG_DATA_HOME/pnpm/store",
+        "%LOCALAPPDATA%/pnpm/store"
+      ],
+      "file": "pnpm.toml",
+      "sha256": "6c66b4313c252d569b27d51a5b408b831c6f6c1e71fd3dffff1c9710598fa1a6",
+      "updated": null
+    },
+    {
+      "id": "prueba-vernadisk",
+      "name": "Plugin de prueba: caché de Vernadisk",
+      "description": "Plugin de ejemplo para probar la tienda. Limpia la caché de la ventana de Vernadisk; se regenera sola al abrir la app.",
+      "author": "Equipo Vernadisk (prueba)",
+      "category": "cache",
+      "safety": "safe",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "paths": [
+        "~/Library/Caches/org.vernadisk.app",
+        "%LOCALAPPDATA%/org.vernadisk.app/EBWebView/Default/Cache",
+        "$XDG_CACHE_HOME/org.vernadisk.app"
+      ],
+      "file": "prueba-vernadisk.toml",
+      "sha256": "d8c5894d84862378c8a6b37577a650825d8d34417944ff64a6d1c4debfa47bc5",
+      "updated": null
+    },
+    {
+      "id": "unity-cache",
+      "name": "Caché de Unity",
+      "description": "Paquetes y recursos que Unity guarda para todos tus proyectos. Se vuelven a descargar al abrirlos.",
+      "author": "Comunidad Vernadisk",
+      "category": "dev",
+      "safety": "safe",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "paths": [
+        "~/Library/Unity/cache",
+        "%LOCALAPPDATA%/Unity/cache",
+        "~/.config/unity3d/cache"
+      ],
+      "file": "unity.toml",
+      "sha256": "9b383f7d1129b4254b2b49ba92b00cbdfbb0dbb6fcc8682f3ee62f478fbbed64",
+      "updated": null
+    }
+  ]
+}

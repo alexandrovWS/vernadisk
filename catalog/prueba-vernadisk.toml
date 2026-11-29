@@ -1,0 +1,20 @@
+# Plugin de prueba: sirve para probar la tienda de punta a punta.
+# Limpia la caché de la propia ventana de Vernadisk (siempre existe y es inofensiva).
+id = "prueba-vernadisk"
+name = "Plugin de prueba: caché de Vernadisk"
+description = "Plugin de ejemplo para probar la tienda. Limpia la caché de la ventana de Vernadisk; se regenera sola al abrir la app."
+category = "cache"
+safety = "safe"
+author = "Equipo Vernadisk (prueba)"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Caches/org.vernadisk.app"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/org.vernadisk.app/EBWebView/Default/Cache"
+
+[[target]]
+os = ["linux"]
+path = "$XDG_CACHE_HOME/org.vernadisk.app"

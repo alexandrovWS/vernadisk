@@ -1,0 +1,20 @@
+id = "firefox-cache"
+name = "Caché de Firefox"
+description = "Copias temporales de páginas web. Firefox las vuelve a descargar. Tus sesiones y contraseñas no se tocan."
+category = "cache"
+safety = "safe"
+preselect = false
+processes = ["firefox"]
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Caches/Firefox/Profiles/*/cache2"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/Mozilla/Firefox/Profiles/*/cache2"
+
+[[target]]
+os = ["linux"]
+path = "$XDG_CACHE_HOME/mozilla/firefox/*/cache2"

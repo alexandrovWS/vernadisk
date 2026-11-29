@@ -1,0 +1,25 @@
+id = "jetbrains-old-caches"
+name = "Cachés de versiones viejas de JetBrains"
+description = "IntelliJ, PyCharm, Android Studio y compañía dejan cachés de cada versión anterior. Se conserva la más nueva de cada uno."
+category = "old-versions"
+safety = "safe"
+processes = ["idea", "pycharm", "webstorm", "studio", "clion", "rider", "goland"]
+author = "Comunidad Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Caches/JetBrains"
+mode = "old-versions"
+keep = 1
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/JetBrains"
+mode = "old-versions"
+keep = 1
+
+[[target]]
+os = ["linux"]
+path = "$XDG_CACHE_HOME/JetBrains"
+mode = "old-versions"
+keep = 1

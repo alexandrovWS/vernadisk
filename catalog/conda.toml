@@ -1,0 +1,16 @@
+id = "conda-pkgs"
+name = "Paquetes descargados de Conda"
+description = "Copias de paquetes de Python que Conda guarda después de instalar. Es lo mismo que limpia «conda clean»."
+category = "dev"
+safety = "review"
+processes = ["conda", "python"]
+author = "Comunidad Vernadisk"
+
+[[target]]
+path = "~/miniconda3/pkgs"
+
+[[target]]
+path = "~/anaconda3/pkgs"
+
+[[target]]
+path = "~/miniforge3/pkgs"

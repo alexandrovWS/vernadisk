@@ -1,0 +1,15 @@
+id = "notion-cache"
+name = "Caché de Notion"
+description = "Imágenes y páginas guardadas temporalmente por la app de Notion. Tus páginas están en la nube y no se tocan."
+category = "cache"
+safety = "safe"
+processes = ["Notion"]
+author = "Comunidad Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Application Support/Notion/Cache"
+
+[[target]]
+os = ["windows"]
+path = "%APPDATA%/Notion/Cache"

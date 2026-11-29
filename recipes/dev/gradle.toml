@@ -1,0 +1,10 @@
+id = "gradle-cache"
+name = "Caché de Gradle (Android / Java)"
+description = "Librerías y compilaciones de Gradle. Se vuelven a descargar, pero el siguiente build de Android tardará más."
+category = "dev"
+safety = "review"
+processes = ["java", "studio"]
+author = "Vernadisk"
+
+[[target]]
+path = "~/.gradle/caches"

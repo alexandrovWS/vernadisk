@@ -1,0 +1,20 @@
+id = "iphone-backups"
+name = "Respaldos de iPhone y iPad"
+description = "Copias completas de tus dispositivos hechas con el Finder o iTunes. Bórralos solo si tienes respaldo en iCloud o ya no tienes ese dispositivo."
+category = "other"
+safety = "review"
+preselect = false
+warning = "Si borras un respaldo, no podrás restaurar ese iPhone o iPad desde esta computadora."
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Application Support/MobileSync/Backup"
+
+[[target]]
+os = ["windows"]
+path = "%APPDATA%/Apple Computer/MobileSync/Backup"
+
+[[target]]
+os = ["windows"]
+path = "%USERPROFILE%/Apple/MobileSync/Backup"

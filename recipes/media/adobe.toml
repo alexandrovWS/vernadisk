@@ -1,0 +1,23 @@
+id = "adobe-media-cache"
+name = "Caché de medios de Adobe"
+description = "Audio y previsualizaciones que Premiere y After Effects generan para editar más rápido. Se regeneran al abrir tus proyectos."
+category = "cache"
+safety = "safe"
+processes = ["Adobe Premiere Pro", "After Effects", "Adobe Media Encoder"]
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Application Support/Adobe/Common/Media Cache Files"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Application Support/Adobe/Common/Media Cache"
+
+[[target]]
+os = ["windows"]
+path = "%APPDATA%/Adobe/Common/Media Cache Files"
+
+[[target]]
+os = ["windows"]
+path = "%APPDATA%/Adobe/Common/Media Cache"

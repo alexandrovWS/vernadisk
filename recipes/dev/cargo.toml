@@ -1,0 +1,13 @@
+id = "cargo-cache"
+name = "Caché de Cargo (Rust)"
+description = "Código fuente de librerías de Rust descargadas. Cargo las vuelve a bajar al compilar."
+category = "dev"
+safety = "safe"
+processes = ["cargo", "rustc"]
+author = "Vernadisk"
+
+[[target]]
+path = "~/.cargo/registry/cache"
+
+[[target]]
+path = "~/.cargo/registry/src"

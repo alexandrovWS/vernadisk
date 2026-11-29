@@ -1,0 +1,11 @@
+id = "windows-update-downloads"
+name = "Descargas de Windows Update ya instaladas"
+description = "Paquetes de actualizaciones que Windows ya instaló. Windows los vuelve a bajar si los necesita. Requiere ejecutar Vernadisk como administrador."
+category = "cache"
+safety = "safe"
+author = "Vernadisk"
+
+[[target]]
+os = ["windows"]
+path = "%SystemRoot%/SoftwareDistribution/Download"
+min_age_days = 10

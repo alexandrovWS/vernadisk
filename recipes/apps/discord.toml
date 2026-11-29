@@ -1,0 +1,27 @@
+id = "discord-cache"
+name = "Caché de Discord"
+description = "Imágenes, GIFs y videos vistos en chats. Discord los vuelve a descargar. No cierra tu sesión."
+category = "cache"
+safety = "safe"
+processes = ["Discord"]
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Application Support/discord/Cache"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Application Support/discord/Code Cache"
+
+[[target]]
+os = ["windows"]
+path = "%APPDATA%/discord/Cache"
+
+[[target]]
+os = ["windows"]
+path = "%APPDATA%/discord/Code Cache"
+
+[[target]]
+os = ["linux"]
+path = "~/.config/discord/Cache"

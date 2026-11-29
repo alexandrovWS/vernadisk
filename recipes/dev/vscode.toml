@@ -1,0 +1,49 @@
+id = "vscode-leftovers"
+name = "Restos de Visual Studio Code"
+description = "Actualizaciones ya instaladas, cachés y datos de versiones viejas de VS Code. Tus extensiones y ajustes no se tocan."
+category = "cache"
+safety = "safe"
+processes = ["Code", "Electron"]
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Caches/com.microsoft.VSCode.ShipIt"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Application Support/Code/Cache"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Application Support/Code/CachedExtensionVSIXs"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Application Support/Code/CachedData"
+mode = "old-versions"
+keep = 1
+
+[[target]]
+os = ["windows"]
+path = "%APPDATA%/Code/Cache"
+
+[[target]]
+os = ["windows"]
+path = "%APPDATA%/Code/CachedExtensionVSIXs"
+
+[[target]]
+os = ["windows"]
+path = "%APPDATA%/Code/CachedData"
+mode = "old-versions"
+keep = 1
+
+[[target]]
+os = ["linux"]
+path = "~/.config/Code/Cache"
+
+[[target]]
+os = ["linux"]
+path = "~/.config/Code/CachedData"
+mode = "old-versions"
+keep = 1

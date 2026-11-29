@@ -1,0 +1,15 @@
+id = "steam-shader-cache"
+name = "Caché de shaders de Steam"
+description = "Gráficos precompilados de tus juegos. Se regeneran, pero los juegos pueden dar tirones las primeras partidas."
+category = "cache"
+safety = "review"
+processes = ["steam", "steam_osx"]
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Application Support/Steam/steamapps/shadercache"
+
+[[target]]
+os = ["linux"]
+path = "~/.steam/steam/steamapps/shadercache"

@@ -1,0 +1,15 @@
+id = "homebrew-cache"
+name = "Caché de Homebrew"
+description = "Instaladores de programas descargados por Homebrew. Se vuelven a bajar si los necesitas."
+category = "dev"
+safety = "safe"
+processes = ["brew"]
+author = "Comunidad Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Caches/Homebrew"
+
+[[target]]
+os = ["linux"]
+path = "$XDG_CACHE_HOME/Homebrew"

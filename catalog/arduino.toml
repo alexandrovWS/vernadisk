@@ -1,0 +1,19 @@
+id = "arduino-staging"
+name = "Descargas ya instaladas de Arduino"
+description = "Archivos .zip de placas y librerías que Arduino IDE ya instaló. Solo sirven para reinstalar."
+category = "installers"
+safety = "safe"
+processes = ["Arduino IDE", "arduino"]
+author = "Comunidad Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Arduino15/staging"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/Arduino15/staging"
+
+[[target]]
+os = ["linux"]
+path = "~/.arduino15/staging"

@@ -1,0 +1,10 @@
+id = "linux-thumbnails"
+name = "Miniaturas de imágenes"
+description = "Vistas previas que el gestor de archivos genera. Se regeneran al abrir las carpetas."
+category = "cache"
+safety = "safe"
+author = "Vernadisk"
+
+[[target]]
+os = ["linux"]
+path = "$XDG_CACHE_HOME/thumbnails"

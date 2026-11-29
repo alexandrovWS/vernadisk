@@ -1,0 +1,18 @@
+id = "deno-cache"
+name = "Caché de Deno"
+description = "Módulos de JavaScript y TypeScript descargados por Deno. Se vuelven a bajar al ejecutar tus proyectos."
+category = "dev"
+safety = "safe"
+author = "Comunidad Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Caches/deno"
+
+[[target]]
+os = ["linux"]
+path = "$XDG_CACHE_HOME/deno"
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/deno"

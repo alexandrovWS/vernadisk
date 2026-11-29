@@ -1,0 +1,20 @@
+id = "user-logs"
+name = "Registros y reportes de fallos"
+description = "Archivos de registro y reportes de fallos de tus apps de hace más de una semana. Solo sirven para diagnosticar problemas viejos."
+category = "logs"
+safety = "safe"
+author = "Vernadisk"
+
+[[target]]
+os = ["macos"]
+path = "~/Library/Logs"
+min_age_days = 7
+
+[[target]]
+os = ["windows"]
+path = "%LOCALAPPDATA%/CrashDumps"
+
+[[target]]
+os = ["windows"]
+path = "%PROGRAMDATA%/Microsoft/Windows/WER/ReportArchive"
+min_age_days = 7

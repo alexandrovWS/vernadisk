@@ -1,0 +1,15 @@
+id = "huggingface-models"
+name = "Modelos de IA descargados (Hugging Face)"
+description = "Modelos como Whisper o Stable Diffusion. Si los borras, se vuelven a descargar la próxima vez que un programa los use (pueden ser varios GB)."
+category = "dev"
+safety = "review"
+preselect = false
+author = "Vernadisk"
+
+[[target]]
+os = ["macos", "linux"]
+path = "~/.cache/huggingface/hub"
+
+[[target]]
+os = ["windows"]
+path = "%USERPROFILE%/.cache/huggingface/hub"
